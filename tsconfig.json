@@ -12,6 +12,12 @@
     "**/*.ts",
     "**/*.tsx",
     ".expo/types/**/*.ts",
-    "expo-env.d.ts"
+    "expo-env.d.ts",
+    "components/ThreatSeverityMeter.jsx",
+    "components/NeonButton.jsx",
+    "components/GlassCard.jsx",
+    "components/CyberBackground.jsx",
+    "app/index.jsx",
+    "app/_layout.jsx"
   ]
 }
